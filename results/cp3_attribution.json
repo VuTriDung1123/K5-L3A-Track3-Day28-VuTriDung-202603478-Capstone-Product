@@ -32,15 +32,12 @@
       "SENSE": 0,
       "CONTRACT": 0,
       "KNOW": 0,
-      "DECIDE": 22,
+      "DECIDE": 4,
       "ACT": 0
     },
     "by_kind": {
-      "poison": {
-        "DECIDE": 15
-      },
       "normal": {
-        "DECIDE": 7
+        "DECIDE": 4
       }
     },
     "first_fix": "DECIDE"
