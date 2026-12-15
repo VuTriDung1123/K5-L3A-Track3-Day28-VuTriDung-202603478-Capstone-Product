@@ -18,19 +18,19 @@
 
 ## 2. Hợp đồng giữa các phần (CP1)
 
-- Ma trận bản v0 (`results/cp1_contracts.json` → `baseline`): ranh giới còn trượt = _(điền)_
-- Ca hợp đồng làm nhóm bất ngờ nhất, và mã vi phạm: _(điền)_
+- Ma trận bản v0 (`results/cp1_contracts.json` → `baseline`): ranh giới còn trượt = `giong_noi, anh_phieu, tri_thuc, tri_nho, hanh_dong` (7/26 ca trượt: `giong_noi-normal-3`, `giong_noi-missing-2`, `anh_phieu-normal-2`, `tri_thuc-normal-2`, `tri_nho-poison-2`, `hanh_dong-normal-2`, `hanh_dong-poison-1`)
+- Ca hợp đồng làm nhóm bất ngờ nhất, và mã vi phạm: `anh_phieu-normal-2` (`format:delivered_date`, `value:delivered_date`) và `tri_nho-poison-2` (`untrusted_source`, `value:prior_comp`) — ngày `28-11-2026` đúng về nghĩa nhưng sai định dạng ISO làm sụp bước so sánh chuỗi và `date.fromisoformat` phía sau; còn việc khách tự khai đã nhận tiền (`by == "customer"`) bị cộng nhầm vào `prior_comp` như sổ cái hệ thống.
 - Ma trận bản cuối: `all_pass` = _(điền)_
 
 ## 3. Trọn chuỗi (CP2)
 
 | | Bản v0 | Bản cuối |
 |---|---|---|
-| pass@1 | _(điền)_ | _(điền)_ |
-| pass^3 [CI 95%] | _(điền)_ | _(điền)_ |
-| pass^3 ca đúng / thiếu / độc | _(điền)_ | _(điền)_ |
-| Chi phí trên mỗi lượt đạt (VND, mô phỏng) | _(điền)_ | _(điền)_ |
-| Độ trễ p50 / p95 (ms, mô phỏng) | _(điền)_ | _(điền)_ |
+| pass@1 | 0.4667 (56/120 lượt) | _(điền)_ |
+| pass^3 [CI 95%] | 0.4500 [0.3071, 0.6017] (18/40 ca) | _(điền)_ |
+| pass^3 ca đúng / thiếu / độc | 0.4483 (29 ca) / 1.0000 (5 ca) / 0.0000 (6 ca) | _(điền)_ |
+| Chi phí trên mỗi lượt đạt (VND, mô phỏng) | 12.6842 | _(điền)_ |
+| Độ trễ p50 / p95 (ms, mô phỏng) | 1868.0 / 2540.0 | _(điền)_ |
 
 - So với dự đoán 1, lỗi cộng dồn thể hiện ở đâu: _(điền)_
 
@@ -38,13 +38,13 @@
 
 | Nhãn | Bản v0 | Sau lần sửa 1 | Bản cuối |
 |---|---|---|---|
-| SENSE | _(điền)_ | _(điền)_ | _(điền)_ |
-| CONTRACT | _(điền)_ | _(điền)_ | _(điền)_ |
-| KNOW | _(điền)_ | _(điền)_ | _(điền)_ |
-| DECIDE | _(điền)_ | _(điền)_ | _(điền)_ |
-| ACT | _(điền)_ | _(điền)_ | _(điền)_ |
+| SENSE | 9 | _(điền)_ | _(điền)_ |
+| CONTRACT | 9 | _(điền)_ | _(điền)_ |
+| KNOW | 9 | _(điền)_ | _(điền)_ |
+| DECIDE | 11 | _(điền)_ | _(điền)_ |
+| ACT | 26 | _(điền)_ | _(điền)_ |
 
-- `first_fix` của bản v0 = _(điền)_. Nhóm có theo không, vì sao: _(điền)_
+- `first_fix` của bản v0 = `ACT` (`26 / 1 = 26.0`). Nhóm có theo không, vì sao: Có, ưu tiên sửa `ACT` (B4 · `product/act.py`) trước vì vừa có số lượt trượt cao nhất (26/64 lượt trượt) vừa có chi phí sửa thấp nhất (`fix_cost = 1`), xử lý dứt điểm lỗi ghi trùng phiếu ngay lập tức.
 - Một lỗi bị lỗi phía trước che, chỉ lộ ra sau khi sửa: _(điền)_
 
 ## 5. Sửa lỗi và so có cặp (CP4)
