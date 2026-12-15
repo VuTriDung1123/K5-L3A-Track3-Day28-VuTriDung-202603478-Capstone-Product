@@ -30,8 +30,8 @@
     "table": {
       "CHECKER": 0,
       "SENSE": 9,
-      "CONTRACT": 9,
-      "KNOW": 9,
+      "CONTRACT": 0,
+      "KNOW": 12,
       "DECIDE": 11,
       "ACT": 0
     },
@@ -39,17 +39,15 @@
       "poison": {
         "SENSE": 3,
         "DECIDE": 6,
-        "KNOW": 3,
-        "CONTRACT": 3
+        "KNOW": 6
       },
       "normal": {
         "SENSE": 6,
-        "CONTRACT": 6,
         "DECIDE": 5,
         "KNOW": 6
       }
     },
-    "first_fix": "CONTRACT"
+    "first_fix": "SENSE"
   },
   "fix_cost": {
     "CHECKER": 2,
