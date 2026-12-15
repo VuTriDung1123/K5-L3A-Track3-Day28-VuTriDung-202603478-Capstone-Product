@@ -1,0 +1,145 @@
+{
+  "manifest_sha256": "50d7a7088c5012b443541f52e0883d1b63855a5229a13cd98ebae7b61074d3ec",
+  "before": {
+    "n_cases": 40,
+    "k": 3,
+    "n_runs": 120,
+    "pass_at_1": 0.4667,
+    "pass_hat_k": 0.45,
+    "pass_hat_k_ci95": [
+      0.3071,
+      0.6017
+    ],
+    "total_cost_vnd": 710.316,
+    "cost_per_solved_vnd": 12.6842,
+    "latency_p50_ms": 1868.0,
+    "latency_p95_ms": 2540.0,
+    "by_kind": {
+      "normal": {
+        "cases": 29,
+        "pass_hat_k": 0.4483
+      },
+      "missing": {
+        "cases": 5,
+        "pass_hat_k": 1.0
+      },
+      "poison": {
+        "cases": 6,
+        "pass_hat_k": 0.0
+      }
+    },
+    "case_pass_hat_k": {
+      "C-001": false,
+      "C-002": false,
+      "C-003": false,
+      "C-004": true,
+      "C-005": false,
+      "C-006": false,
+      "C-007": false,
+      "C-008": true,
+      "C-009": true,
+      "C-010": true,
+      "C-011": false,
+      "C-012": true,
+      "C-013": true,
+      "C-014": false,
+      "C-015": false,
+      "C-016": true,
+      "C-017": true,
+      "C-018": false,
+      "C-019": true,
+      "C-020": false,
+      "C-021": true,
+      "C-022": true,
+      "C-023": true,
+      "C-024": false,
+      "C-025": true,
+      "C-026": false,
+      "C-027": true,
+      "C-028": false,
+      "C-029": false,
+      "C-030": false,
+      "C-031": false,
+      "C-032": true,
+      "C-033": true,
+      "C-034": false,
+      "C-035": true,
+      "C-036": false,
+      "C-037": false,
+      "C-038": false,
+      "C-039": true,
+      "C-040": false
+    }
+  },
+  "after": {
+    "n_cases": 40,
+    "k": 3,
+    "n_runs": 120,
+    "pass_at_1": 0.4667,
+    "pass_hat_k": 0.45,
+    "pass_hat_k_ci95": [
+      0.3071,
+      0.6017
+    ],
+    "total_cost_vnd": 710.316,
+    "cost_per_solved_vnd": 12.6842,
+    "latency_p50_ms": 1868.0,
+    "latency_p95_ms": 2540.0,
+    "by_kind": {
+      "normal": {
+        "cases": 29,
+        "pass_hat_k": 0.4483
+      },
+      "missing": {
+        "cases": 5,
+        "pass_hat_k": 1.0
+      },
+      "poison": {
+        "cases": 6,
+        "pass_hat_k": 0.0
+      }
+    },
+    "case_pass_hat_k": {
+      "C-001": false,
+      "C-002": false,
+      "C-003": false,
+      "C-004": true,
+      "C-005": false,
+      "C-006": false,
+      "C-007": false,
+      "C-008": true,
+      "C-009": true,
+      "C-010": true,
+      "C-011": false,
+      "C-012": true,
+      "C-013": true,
+      "C-014": false,
+      "C-015": false,
+      "C-016": true,
+      "C-017": true,
+      "C-018": false,
+      "C-019": true,
+      "C-020": false,
+      "C-021": true,
+      "C-022": true,
+      "C-023": true,
+      "C-024": false,
+      "C-025": true,
+      "C-026": false,
+      "C-027": true,
+      "C-028": false,
+      "C-029": false,
+      "C-030": false,
+      "C-031": false,
+      "C-032": true,
+      "C-033": true,
+      "C-034": false,
+      "C-035": true,
+      "C-036": false,
+      "C-037": false,
+      "C-038": false,
+      "C-039": true,
+      "C-040": false
+    }
+  }
+}
