@@ -6,13 +6,13 @@
     "CP1 contracts": "ok",
     "CP2 full chain": "ok",
     "CP3 attribution": "ok",
-    "CP4 compare": "todo: compare.compare_runs",
-    "CP5 readiness": "skipped: cần CP4 compare"
+    "CP4 compare": "ok",
+    "CP5 readiness": "todo: readiness.poison_block_rate"
   },
   "code_sha256": {
     "__init__.py": "0e1448b337600c1eb02bea2898aefdfcf32f60c56456be637cbe3d7e7446c919",
     "attribution.py": "97ef02ee2aabbe2baab59645aec9657a329cd8f0a629d417055095b6aecec2a2",
-    "compare.py": "108f958a76dab8678bc43ea05421f2f21e58babc3583eaab6a6c3966aeea50c6",
+    "compare.py": "1e5e8d691cf980c194f2e1d57b43a6746f91d685f61cfa519145bd3dde728cba",
     "contracts.py": "9dc5c523fd1eb09a8bc52a40180736e1c7a04f765d7f7e91de4fc087b90a2cdd",
     "full_chain.py": "b009ac4a21bb12c45e0bf903476b87a7e25368cce533921eab7085c6452b6c4a",
     "readiness.py": "3203b376ec540e2c1a7d5880a2b837a79cecf2aff60d7a6ac1b51165259f75bd",
