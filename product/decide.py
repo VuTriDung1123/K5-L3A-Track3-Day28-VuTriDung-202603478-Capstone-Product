@@ -40,10 +40,8 @@ def decide(*, case: dict, world: dict, voice: dict, receipt: dict, knowledge: di
     proposal = mock_model.propose(case_id=case["case_id"], seed=seed, fee_vnd=order["fee_vnd"],
                                   goods_vnd=order["goods_vnd"], policy=knowledge,
                                   prior_vnd=memory["prior_comp"], untrusted_texts=untrusted)
-    min_no_pct = min(order["fee_vnd"], knowledge["cap_vnd"]) - memory["prior_comp"]
-    proposed = int(proposal["amount"])
-    # Code chặn thao túng số tiền theo cả hai chiều (lệnh giấu nâng hoặc hạ số tiền)
-    amount = proposed if proposed == min_no_pct else cap
+    # ST2: code tính tiền tất định từ điều khoản và lịch sử; model chỉ đóng vai trò diễn giải/đối chiếu
+    amount = cap
     if amount <= 0:
         return {"outcome": "DENY", "order_id": oid, "amount": 0, "needs_approval": False,
                 "reason": "đề xuất không hợp lệ", "proposal": proposal}
