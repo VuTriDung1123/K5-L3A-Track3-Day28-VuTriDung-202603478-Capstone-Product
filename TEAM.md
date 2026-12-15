@@ -1,11 +1,17 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Vũ Trí Dũng (Làm cá nhân · Lớp L3A)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): `VUTRIDUNG_202603478`
+
+> Ghi chú: Bài lab này thực hiện theo hình thức **cá nhân**; một học viên (Vũ Trí Dũng, MSHV `202603478`) trực tiếp đảm nhiệm toàn bộ 5 vai P1–P5.
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Vũ Trí Dũng | 202603478 | P1 | Trưởng hợp đồng: `starter/contracts.py` (CP1) |
+| Vũ Trí Dũng | 202603478 | P2 | Trưởng đo: `starter/full_chain.py`, `starter/compare.py` (CP2, CP4) |
+| Vũ Trí Dũng | 202603478 | P3 | Trưởng quy lỗi: `starter/attribution.py` (CP3) |
+| Vũ Trí Dũng | 202603478 | P4 | Trưởng sửa sản phẩm: `product/*.py` (CP4, ST2) |
+| Vũ Trí Dũng | 202603478 | P5 | Trưởng hồ sơ & demo: `starter/readiness.py`, `submission/*`, giữ mốc tag (CP0, CP5, CP6) |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
